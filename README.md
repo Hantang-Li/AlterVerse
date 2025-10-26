@@ -2,6 +2,8 @@
 
 **AlterVerse** is a hackathon project built to test the creative limits of integrating the Qwen LLM with Boson's `higgs-audio` API. It's a Python script that lets you automatically transform any video into a funny, shareable meme clip with a new, perfectly-synced voice and style.
 
+You can find the test input video (input.mkv) and some output videos under the 'out' folder.
+
 ## What It Does
 
 This app provides a fun pipeline for creating shareable memes:
